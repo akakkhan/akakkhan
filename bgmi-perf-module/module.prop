@@ -1,0 +1,6 @@
+id=bgmi-performance-no-fps-drop
+name=BGMI Performance - No FPS Drop
+version=1.0
+versionCode=1
+author=RootUser
+description=Magisk module to optimize BGMI performance and prevent FPS drops for rooted Android devices.

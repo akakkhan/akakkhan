@@ -1,0 +1,6 @@
+id=bgmi-aim-assist-tuning
+name=BGMI Aim Assist Tuning
+version=1.0
+versionCode=1
+author=RootUser
+description=Magisk module tuning touch/gyro/display for smoother aiming in BGMI. No cheats, only device tuning.
